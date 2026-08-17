@@ -1,7 +1,5 @@
 # README.md
- # Police NPC System (v0.1.0 Trial)
-
-
+ 
 # Police NPC System (v0.1.0 Trial)
 
 This is the trial version of a QBCore-based Police NPC system designed for FiveM servers. It provides basic NPC police behaviour and serves as a foundation for future updates.
